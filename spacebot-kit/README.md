@@ -1,6 +1,7 @@
 # Spacebot Rover Kit
 
 Code and notes for a line-following rover with an object-reading arm, built on an Arduino Nano. The student worksheet follows the same order as the folders below.
+https://docs.google.com/document/d/1gzOZmvPOlycLE2lz935gsNGHn9SZdbbSCnHCQyKssi8/view?tab=t.0
 
 ## Folders
 
